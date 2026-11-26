@@ -1,0 +1,11 @@
+tensorflow==2.16.2
+keras==3.15.1
+numpy==1.26.4
+pettingzoo[atari]==1.27.0
+multi-agent-ale-py==0.1.12
+gymnasium==1.4.0
+pygame-ce==2.5.8
+matplotlib==3.11.2
+Pillow==13.0.0
+ipykernel==7.4.0
+AutoROM==0.6.1
